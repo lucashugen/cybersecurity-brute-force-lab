@@ -38,4 +38,8 @@ Cada atividade possui uma documentação própria, contendo conceitos, procedime
 
 Todos os procedimentos foram realizados em máquinas virtuais destinadas à prática, dentro de uma rede virtual isolada.
 
+Evidências disponíveis em :
+
+![](../images/ambiente/96.png),![](../ambiente/ftp/116.png),![](../images/ambiente/KaliLinux_ambiente.png).
+
 O laboratório possui finalidade exclusivamente educacional, com foco na compreensão de vulnerabilidades e no aprendizado de medidas de proteção.
