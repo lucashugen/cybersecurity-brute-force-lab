@@ -40,7 +40,7 @@ O laboratório registrou uma autenticação bem-sucedida utilizando a conta `msf
 
 ## 5. Evidências
 
-As capturas de tela relacionadas à enumeração e aos testes estão disponíveis em `images/smb/`.
+As capturas de tela relacionadas à enumeração e aos testes estão disponíveis em ![](../images/sbm/105.png),![](../images/sbm/107.png),![](../images/sbm/108.png),![](../images/sbm/109.png),![](../images/sbm/111.png),![](../images/sbm/112.png),![](../images/sbm/113.png).
 
 ## 6. Medidas de proteção
 
