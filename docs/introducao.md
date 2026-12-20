@@ -40,6 +40,6 @@ Todos os procedimentos foram realizados em máquinas virtuais destinadas à prá
 
 Evidências disponíveis em :
 
-![](../images/ambiente/96.png),![](../ambiente/ftp/116.png),![](../images/ambiente/KaliLinux_ambiente.png).
+![](../images/ambiente/96.png),![](../images/ambiente/116.png),![](../images/ambiente/KaliLinux_ambiente.png).
 
 O laboratório possui finalidade exclusivamente educacional, com foco na compreensão de vulnerabilidades e no aprendizado de medidas de proteção.
