@@ -34,7 +34,7 @@ Também evidenciou a importância de proteger serviços de transferência de arq
 
 ## 5. Evidências
 
-As capturas de tela relacionadas ao teste estão disponíveis em `images/ftp/`.
+As capturas de tela relacionadas ao teste estão disponíveis em ![](../images/ftp/97.png),![](../images/ftp/98.png),![](../images/ftp/99.png),![](../images/ftp/100.png),![](../images/ftp/101.png).
 
 ## 6. Medidas de proteção
 
