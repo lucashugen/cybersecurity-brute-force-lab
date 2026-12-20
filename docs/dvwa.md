@@ -30,7 +30,7 @@ A configuração demonstra a preparação da automação, mas não deve ser inte
 
 ## 5. Evidências
 
-As capturas de tela relacionadas ao exercício estão disponíveis em `images/web/`.
+As capturas de tela relacionadas ao exercício estão disponíveis em ![](../images/web/104.png),![](../images/web/114.png),![](../images/web/115.png).
 
 ## 6. Medidas de proteção
 
